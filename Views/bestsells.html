@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shelves - Best Sellers</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="style.css">
+    <style>
+                body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fdfaf7;
+            color: #333;
+        }
+        .section-title {
+            margin: 40px 0;
+            font-weight: bold;
+            color: #333;
+        }
+        .book-card {
+            border: none;
+            transition: transform 0.3s;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 100%;
+        }
+        .book-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .book-img {
+            height: 350px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .genre-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: rgba(142, 33, 50, 0.85);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        .price-tag {
+            color: #8e2132;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .btn-add-cart {
+            background-color: #8e2132;
+            color: white;
+            border: none;
+        }
+        .btn-add-cart:hover {
+            background-color: #6d1a27;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm mb-5">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">Shelves</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">Category</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bestsells.html">BestSells</a></li>
+                    <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<div class="container pb-5">
+    <h2 class="text-center section-title">Bestsellers</h2>
+    
+    <div class="row g-4">
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Thriller</span>
+                <img src="download (5).jfif" class="card-img-top book-img" alt="The Housemaid">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The Housemaid</h5>
+                    <p class="text-muted small">Freida McFadden</p>
+                    <p class="price-tag mb-3">$24.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Fantasy</span>
+                <img src="download (4).jfif" class="card-img-top book-img" alt="Iron Flame">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Iron Flame</h5>
+                    <p class="text-muted small">Rebecca Yarros</p>
+                    <p class="price-tag mb-3">$31.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Fiction</span>
+                <img src="download.png" class="card-img-top book-img" alt="Yellowface">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Yellowface</h5>
+                    <p class="text-muted small">R.F. Kuang</p>
+                    <p class="price-tag mb-3">$27.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Romance</span>
+                <img src="download (3).jfif" class="card-img-top book-img" alt="The Light We Carry">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The Light We Carry</h5>
+                    <p class="text-muted small">Michelle Obama</p>
+                    <p class="price-tag mb-3">$29.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row g-4">
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Thriller</span>
+                <img src="The-American-Roommate-Experiment-by-Elena-Armas-d392719b3f7146aeb229109c89f38336.jpg" class="card-img-top book-img" alt="The Housemaid">
+                <div class="card-body text-center">
+                    <h5 class="card-title">TheAmericanRoommateExperiment</h5>
+                    <p class="text-muted small">ElenaArmas</p>
+                    <p class="price-tag mb-3">$30.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Hestory</span>
+                <img src="download (17).jfif" class="card-img-top book-img" alt="Iron Flame">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Ansint World</h5>
+                    <p class="text-muted small">Susan Wies Bauer</p>
+                    <p class="price-tag mb-3">$40.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Fantasy</span>
+                <img src="download (18).jfif" class="card-img-top book-img" alt="Lost Migat">
+                <div class="card-body text-center">
+                    <h5 class="card-title"></h5>
+                    <p class="text-muted small">Lost Migat</p>
+                    <p class="price-tag mb-3">$27.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Horor</span>
+                <img src="978180336403220251007-2-4u91nh.jpg" class="card-img-top book-img" alt="The Light We Carry">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The House thet horor bult</h5>
+                    <p class="text-muted small">Michelle Obama</p>
+                    <p class="price-tag mb-3">$29.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row g-4">
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Romance</span>
+                <img src="download (5).jfif" class="card-img-top book-img" alt="The Housemaid">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The Housemaid</h5>
+                    <p class="text-muted small">Freida McFadden</p>
+                    <p class="price-tag mb-3">$24.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Fantasy</span>
+                <img src="download (4).jfif" class="card-img-top book-img" alt="Iron Flame">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Iron Flame</h5>
+                    <p class="text-muted small">Rebecca Yarros</p>
+                    <p class="price-tag mb-3">$31.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">Since-Fiction</span>
+                <img src="download (19).jfif" class="card-img-top book-img" alt="children of time">
+                <div class="card-body text-center">
+                    <h5 class="card-title">children of time</h5>
+                    <p class="text-muted small">Adrian Tchaikovsky</p>
+                    <p class="price-tag mb-3">$29.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">action</span>
+                <img src="pro_pbid_4352438.webp" class="card-img-top book-img" alt="The last Obissey">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The last Obissey</h5>
+                    <p class="text-muted small">James Rolles</p>
+                    <p class="price-tag mb-3">$30</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="row g-4">
+        <div class="col-md-3">
+            <div class="card book-card">
+                <span class="genre-badge">fiction</span>
+                <img src="download (20).jfif" class="card-img-top book-img" alt="The Bright EDGE of the World">
+                <div class="card-body text-center">
+                    <h5 class="card-title">The Bright EDGE of the World</h5>
+                    <p class="text-muted small">Eowen Livy</p>
+                    <p class="price-tag mb-3">$26.99</p>
+                    <button class="btn btn-add-cart w-100">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

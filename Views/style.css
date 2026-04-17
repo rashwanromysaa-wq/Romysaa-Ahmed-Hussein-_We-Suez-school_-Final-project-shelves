@@ -1,0 +1,31 @@
+body {
+
+            font-family: 'Poppins', sans-serif;
+            background-color: #fdfaf7;
+            color: #333;
+
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.btn-dark {
+    border-radius: 20px;
+    padding: 10px 30px;
+}
+ .category-card {
+            transition: transform 0.3s shadow 0.3s;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Shelves - Feedbackd</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="style.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+    <style>
+        body {
+            background-color: #fdfaf7;
+            font-family: 'Poppins', sans-serif;
+        }
+        .feedback-section {
+            padding: 60px 0;
+        }
+        .feedback-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            background: #fff;
+            height: 100%;
+        }
+        .feedback-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .star-rating {
+            color: #ffc107; /* Gold color for stars */
+            margin-bottom: 15px;
+        }
+        .user-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 2px solid #8e2132;
+        }
+        .quote-icon {
+            color: #d7ccc8;
+            font-size: 2rem;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+    </style>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="/">Shelves</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">Category</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bestsells.html">BestSells</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="feedback.html">Feedbacks</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <h2 class="text-center mb-5">What our readers say?</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-3 border-0 bg-light">
+                    <p class="fst-italic text-muted">"Very fast delivery service! The books arrived in brand new condition."</p>
+                    <h6 class="fw-bold">Romysaa Ahmed</h6>
+                </div>
+            </div>
+            </div>
+    </div>
+
+<section class="feedback-section container">
+    <div class="text-center mb-5">
+        <h2 style="color: #3e2723; font-weight: bold;">What Our Readers Say</h2>
+        <p class="text-muted">Real reviews from our amazing community</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"Fast delivery and the book arrived in perfect condition. The collection they have is truly unique!"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="https://i.pravatar.cc/100?img=1" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Sarah Johnson</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i> </div>
+                <p class="card-text">"Great customer service. I had an issue with my order and they resolved it within an hour. Highly recommended."</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="https://i.pravatar.cc/100?img=2" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Ahmed Ali</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"The website is so easy to use. I love the 'Best Sellers' section, it helps me find my next read easily!"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="https://i.pravatar.cc/100?img=3" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Emily Davis</h6>
+                        <small class="text-muted">Avid Reader</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"i found all y favoret books here"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="images (8).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Mariem Mohamed</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i> </div>
+                <p class="card-text">"every book has a good price and i liked it"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (16).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Adel Ahmed</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"the website is so easy"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (15).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Jana Hassan</h6>
+                        <small class="text-muted">Avid Reader</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"the most thing i liked in this website the feedback page that mean the resbect for customer "</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (14).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Eman Ramy</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i> </div>
+                <p class="card-text">"this website is my favoret wesite"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (13).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Amir Ali</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"i alwyse bay my books from here"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (12).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Laila Ali</h6>
+                        <small class="text-muted">Avid Reader</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"this website should take more than 5 stars"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="images (7).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Ramiz Gamal</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i> </div>
+                <p class="card-text">"Great customer service. I had an issue with my order and they resolved it within an hour. Highly recommended."</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (11).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Ahmed Ali</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">" I love the 'Best Sellers' section, it helps me find my next read easily!"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (10).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Yasser Ali</h6>
+                        <small class="text-muted">Avid Reader</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"Fast delivery and the book arrived in perfect condition. "</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (9).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Hanen Mostafa</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i> </div>
+                <p class="card-text">"I had an issue with my order and they resolved it within an hour. Highly recommended."</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="images (6).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Moner Shirif</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"The website is so easy to use"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="images (5).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Rania Mohamed</h6>
+                        <small class="text-muted">Avid Reader</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"easy to use"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (8).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Sarah Ahmed</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i> </div>
+                <p class="card-text">"Great customer service."</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (7).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Mona Ali</h6>
+                        <small class="text-muted">Verified Buyer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feedback-card p-4">
+                <i class="fas fa-quote-right quote-icon"></i>
+                <div class="star-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="card-text">"the website so good and have all types of books"</p>
+                <div class="d-flex align-items-center mt-3">
+                    <img src="download (6).jfif" class="user-img me-3" alt="User">
+                    <div>
+                        <h6 class="mb-0">Rahma Ahmed</h6>
+                        <small class="text-muted">Avid Reader</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
